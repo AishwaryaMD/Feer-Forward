@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+         
+         <servlet>
+    <servlet-name>AdminViewDonorsServlet</servlet-name>
+    <servlet-class>com.feedforward.controller.AdminViewDonorsServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminViewDonorsServlet</servlet-name>
+    <url-pattern>/AdminViewDonorsServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>DeleteDonorServlet</servlet-name>
+    <servlet-class>com.feedforward.controller.DeleteDonorServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteDonorServlet</servlet-name>
+    <url-pattern>/DeleteDonorServlet</url-pattern>
+</servlet-mapping>
+
+  <servlet>
+    <servlet-name>AdminViewDonorPostsServlet</servlet-name>
+    <servlet-class>com.feedforward.controller.AdminViewDonorPostsServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminViewDonorPostsServlet</servlet-name>
+    <url-pattern>/AdminViewDonorPostsServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>AdminViewReceiversServlet</servlet-name>
+    <servlet-class>com.feedforward.controller.AdminViewReceiversServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminViewReceiversServlet</servlet-name>
+    <url-pattern>/AdminViewReceiversServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>AdminViewReceiverRequestsServlet</servlet-name>
+    <servlet-class>com.feedforward.controller.AdminViewReceiverRequestsServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminViewReceiverRequestsServlet</servlet-name>
+    <url-pattern>/AdminViewReceiverRequestsServlet</url-pattern>
+</servlet-mapping>
+
+<!-- APPROVE RECEIVER -->
+<servlet>
+    <servlet-name>ApproveReceiverServlet</servlet-name>
+    <servlet-class>com.feedforward.controller.ApproveReceiverServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>ApproveReceiverServlet</servlet-name>
+    <url-pattern>/ApproveReceiverServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>AdminViewFoodPostsServlet</servlet-name>
+    <servlet-class>com.feedforward.controller.AdminViewFoodPostsServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AdminViewFoodPostsServlet</servlet-name>
+    <url-pattern>/AdminViewFoodPostsServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+  <servlet-name>AdminViewSingleDonorPostsServlet</servlet-name>
+  <servlet-class>com.feedforward.controller.AdminViewSingleDonorPostsServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+  <servlet-name>AdminViewSingleDonorPostsServlet</servlet-name>
+  <url-pattern>/AdminViewSingleDonorPostsServlet</url-pattern>
+</servlet-mapping>
+
+
+
+    
+
+
+
+ </web-app>
